@@ -1,0 +1,14 @@
+body {
+    font-family: sans-serif;
+}
+h2 {
+    font-family: arial;
+}
+a {
+    color: green;
+    text-decoration: none;
+}
+a:hover,
+a:active {
+    color: red;
+}

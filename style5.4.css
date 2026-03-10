@@ -1,0 +1,14 @@
+h1 {display: none;}
+
+.wrapper {width: 400px; height: 300px; position: relative; border: 2px solid; margin: 20px auto;}
+
+.centerbox {width: 200px; height: 100px; background-color: lightblue; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);}
+
+.cornerbox {width: 10px; height: 10px; background-color: lightcoral; position: absolute; bottom: 0; right: 0;}
+
+ul {text-align: center;
+padding: 5px 15px;
+background-color: #f0f0f0;
+border-radius: 4px;
+}
+li {display: inline-block;}
